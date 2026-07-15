@@ -24,10 +24,10 @@ api.get("/models", (req, res) => {
 });
 
 const generators = {
-  loop0: require("./generators/method0"),
-  loop1: require("./generators/method1"),
-  loop2: require("./generators/method2"),
-  loop3: require("./generators/method3"),
+  'Prompt': require("./generators/method0"),
+  'Spec': require("./generators/method1"),
+  'Validation': require("./generators/method2"),
+  'LLM-as-a-judge': require("./generators/method3"),
 };
 
 api.get("/paradigms", (req, res) => {
